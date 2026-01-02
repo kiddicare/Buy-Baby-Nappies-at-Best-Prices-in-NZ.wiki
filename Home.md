@@ -7,8 +7,6 @@ Kiddicare Nappies are premium baby nappies in New Zealand, offering hypoallergen
   - newborn nappies
   - toddler nappies
 
-# Kiddicare Nappies
-
 ## Infobox
 
 | Attribute            | Details |
